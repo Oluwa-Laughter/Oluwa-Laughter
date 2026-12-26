@@ -1,6 +1,8 @@
 # Isaac Makinde
 
-I'm a software engineer in Lagos. I started in frontend and followed the problems down: smart contracts, privacy tools, and AI agents that have to ask first. I studied Mathematics at the University of Lagos, and it still shapes how I build.
+I'm a software engineer in Lagos. Most people call me Laughter, because that is what Isaac means.
+
+I started in frontend and kept going: backends, smart contracts, privacy tools, and AI agents that have to ask first. I studied Mathematics at the University of Lagos, and it still shapes how I build.
 
 [![From interface to protocol](https://raw.githubusercontent.com/Oluwa-Laughter/isaacmakinde/main/public/og/home.png)](https://isaacmakinde.xyz)
 
@@ -22,6 +24,14 @@ I'm a software engineer in Lagos. I started in frontend and followed the problem
 - **[HashGuard](https://github.com/Oluwa-Laughter/hashguard)**: escrowed payments with an AI assistant, a two-person hackathon build
 - **[StacksRaise](https://github.com/Oluwa-Laughter/stacksraise)**: crowdfunding in Clarity, with deadlines set by block height
 - **[Kanban](https://github.com/Oluwa-Laughter/kanban-task-management)** and **[Klimate](https://github.com/Oluwa-Laughter/klimate)**: where the frontend work shows
+
+### What I built while learning Solidity
+
+At Web3Bridge, and through Cyfrin Updraft up to Advanced Foundry:
+
+- **[Name & Mint](https://github.com/Oluwa-Laughter/name-mint-price)**: an ENS and NFT app on an upgradeable EIP-2535 Diamond, on Sepolia. [Try it](https://name-and-mint.vercel.app)
+- **[Confidential token](https://github.com/Oluwa-Laughter/erc7984-confidential-fungible-token)**: a study of the ERC-7984 interface, without real encryption
+- **[Yield vault](https://github.com/Oluwa-Laughter/erc4626-yield-vault)**, **[lending market](https://github.com/Oluwa-Laughter/collaterized-lending)**, **[multisig payroll](https://github.com/Oluwa-Laughter/eip712-multisig-payroll)**, **[DAO treasury](https://github.com/Oluwa-Laughter/dao-treasury-governance)** and **[token launchpad](https://github.com/Oluwa-Laughter/erc20-token-launchpad)**, all tested in Foundry
 
 ### Open source
 
