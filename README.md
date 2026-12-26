@@ -1,127 +1,43 @@
-<div align="center">
+# Isaac Makinde
 
-# Hi, I'm Isaac Makinde 👋
+I'm a software engineer in Lagos. I started in frontend and followed the problems down: smart contracts, privacy tools, and AI agents that have to ask first. I studied Mathematics at the University of Lagos, and it still shapes how I build.
 
-### Blockchain Engineer 
+[![From interface to protocol](https://raw.githubusercontent.com/Oluwa-Laughter/isaacmakinde/main/public/og/home.png)](https://isaacmakinde.xyz)
 
-**Building secure smart contracts and practical on-chain products.**
+**[isaacmakinde.xyz](https://isaacmakinde.xyz)** · [Résumé](https://isaacmakinde.xyz/resume) · [LinkedIn](https://linkedin.com/in/isaacmakinde) · [X](https://x.com/isaacmakinde_) · [Telegram](https://t.me/isaacmakinde) · [Email](mailto:ismakinde@gmail.com)
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/isaacmakinde)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/isaacmakinde/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/isaacmakinde_)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ismakinde@gmail.com)
+### What I'm building
 
-</div>
+**[StealthBridge](https://github.com/stealthbridge-labs)**: private cross-border stablecoin payments on Stellar. The ledger does not show who you paid or how much. Next.js, a TypeScript SDK on npm and a Rust backend. Live on Testnet. [Case study](https://isaacmakinde.xyz/work/stealthbridge)
 
----
+**[PrigenFi](https://github.com/Oluwa-Laughter/prigenfi)**: an AI agent researches DeFi vaults and sends you a proposal. You choose the amount in private and sign it yourself. Built on Zama's FHE, on Sepolia. [Case study](https://isaacmakinde.xyz/work/prigenfi)
 
-## About Me
+**[Zerynex](https://github.com/Oluwa-Laughter/zerynex)**: a linter that catches privacy leaks in Zcash transactions before they are signed. One Rust engine, used from the command line, the browser, npm, PyPI and Go. [Case study](https://isaacmakinde.xyz/work/zerynex)
 
-I'm a **Blockchain Engineer** focused on building secure, reliable, and useful on-chain systems.
+### Also worth a look
 
-My background in **Mathematics** shaped the way I approach software: breaking complex problems into clear structures, reasoning about edge cases, and caring about correctness. I started in frontend engineering and now apply that product mindset to smart contracts, decentralized applications, DeFi, privacy, and blockchain infrastructure.
+- **[Zerant](https://github.com/Oluwa-Laughter/zerant-protocol)**: credentials that share one fact at a time, on Zcash testnet
+- **[Kudex](https://github.com/Oluwa-Laughter/kudex)**: signed quotes and settlement, with limits on agents written in Solidity
+- **[ZPulse](https://github.com/Oluwa-Laughter/zpulse)**: checks that Zcash's shielded supply adds up
+- **[HashGuard](https://github.com/Oluwa-Laughter/hashguard)**: escrowed payments with an AI assistant, a two-person hackathon build
+- **[StacksRaise](https://github.com/Oluwa-Laughter/stacksraise)**: crowdfunding in Clarity, with deadlines set by block height
+- **[Kanban](https://github.com/Oluwa-Laughter/kanban-task-management)** and **[Klimate](https://github.com/Oluwa-Laughter/klimate)**: where the frontend work shows
 
-- 🔐 Building and testing smart contracts with **Solidity + Foundry**
-- ⛓️ Working across **Ethereum/EVM ecosystems** and exploring multi-chain infrastructure
-- 🧪 Interested in **smart contract security, DeFi, cryptography, privacy, and protocol design**
-- 🌍 Contributing to **open-source Web3 projects**
-- 🧩 Bringing frontend experience into dApps with **Next.js, React, TypeScript, Ethers.js, and Web3 tooling**
+### Open source
 
----
+[77 merged pull requests](https://isaacmakinde.xyz/open-source) across 41 repositories. A few of them:
 
-## Tech Stack
+- [Besu #11873](https://github.com/besu-eth/besu/pull/11873): faster memory reads and writes in the EVM of an Ethereum client
+- [Erigon #26118](https://github.com/erigontech/erigon/pull/26118): one safe command for rebuilding indexes and renewing salts
+- [soro-mutants #202](https://github.com/Ay-obami/soro-mutants/pull/202): mutation tests for Soroban token and authorisation bugs
 
-### Blockchain & Smart Contracts
+### Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Foundry-1C1C1C?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Chainlink-375BD2?style=for-the-badge&logo=chainlink&logoColor=white" />
-</p>
+| | |
+| --- | --- |
+| Frontend | TypeScript, React, Next.js, Tailwind CSS, Framer Motion |
+| Contracts | Solidity, Foundry, Rust with Soroban, Clarity, Viem, Wagmi |
+| Backend | Node.js, Axum, PostgreSQL, Supabase, MCP servers |
+| Still learning | Zero-knowledge circuits, homomorphic encryption, Ethereum client internals |
 
-### Frontend & dApp Development
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-</p>
-
-### Tools & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
-
----
-
-## Selected Projects
-
-### 🟧 [StacksRaise](https://github.com/Oluwa-Laughter/stacksraise)
-A **trustless crowdfunding protocol secured by Bitcoin through Stacks**, built with Clarity and Scaffold Stacks. Campaigns use block-height deadlines, non-custodial STX escrow, fully on-chain project metadata, creator claims for successful raises, and guaranteed contributor refunds when funding goals are missed.
-
-
-### 🔐 [Cyvera](https://github.com/Oluwa-Laughter/cyvera)
-A **confidential zero-loss prize savings protocol** built with Solidity, Foundry, Zama fhEVM, and ERC-7984 concepts. It combines DeFi prize savings with privacy-preserving computation on Ethereum Sepolia.
-
-### 🛡️ [HashGuard](https://github.com/Oluwa-Laughter/hashguard)
-A programmable payments protocol on **HashKey Chain** featuring protected transfers, non-custodial escrow, batch payments, schedules, and smart-contract-driven payment flows.
-
-### ⚡ [ZPulse](https://github.com/Oluwa-Laughter/zpulse)
-A **Zcash network and shielded-supply intelligence platform** built around the Zcash Foundation's Zebra node, featuring real-time network telemetry, shielded-pool analytics, block exploration, node monitoring, and an interactive JSON-RPC developer toolkit.
-
----
-
-## What I'm Exploring
-
-```text
-Smart Contract Engineering
-├── Solidity & Foundry
-├── Testing, fuzzing & invariants
-├── Smart contract security
-├── DeFi & payment protocols
-├── Privacy-preserving applications
-├── Cryptography & zero-knowledge systems
-└── Blockchain infrastructure
-```
-
----
-
-## Open Source
-
-I enjoy contributing to open-source projects across the Web3 ecosystem, especially where I can improve **developer experience, documentation, reliability, and protocol tooling**.
-
-I'm particularly interested in ecosystems working on **privacy, decentralized infrastructure, smart contracts, and public goods**.
-
----
-
-<div align="center">
-
-### Let's Connect
-
-I'm open to collaborating on **smart contracts, DeFi, privacy, blockchain infrastructure, and open-source Web3 projects**.
-
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/isaacmakinde)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/isaacmakinde/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/isaacmakinde_)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ismakinde@gmail.com)
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=Oluwa-Laughter&style=flat-square" alt="Profile views" />
-
-</div>
+I'm open to engineering roles and collaborations. [Say hello](https://isaacmakinde.xyz/#contact).
