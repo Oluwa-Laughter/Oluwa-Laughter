@@ -4,7 +4,12 @@ I'm a software engineer in Lagos. Most people call me Laughter, because that is 
 
 I started in frontend and kept going: backends, smart contracts, privacy tools, and AI agents that have to ask first. I studied Mathematics at the University of Lagos, and it still shapes how I build.
 
-[![From interface to protocol](https://raw.githubusercontent.com/Oluwa-Laughter/isaacmakinde/main/public/og/home.png)](https://isaacmakinde.xyz)
+<a href="https://isaacmakinde.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+    <img src=".github/readme/hero-light.svg" alt="From interface to protocol. Isaac Makinde, software engineer." width="100%">
+  </picture>
+</a>
 
 **[isaacmakinde.xyz](https://isaacmakinde.xyz)** · [Résumé](https://isaacmakinde.xyz/resume) · [LinkedIn](https://linkedin.com/in/isaacmakinde) · [X](https://x.com/isaacmakinde_) · [Telegram](https://t.me/isaacmakinde) · [Email](mailto:ismakinde@gmail.com)
 
