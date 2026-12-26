@@ -1,6 +1,6 @@
 # Isaac Makinde
 
-I'm a software engineer in Lagos. Most people call me Laughter, because that is what Isaac means.
+I'm Isaac, though most people call me Laughter. I'm a software engineer who builds the whole product, from the screen you touch to the contract underneath.
 
 I started in frontend and kept going: backends, smart contracts, privacy tools, and AI agents that have to ask first. I studied Mathematics at the University of Lagos, and it still shapes how I build.
 
